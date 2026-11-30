@@ -1,0 +1,32 @@
+Light Study: third-party material
+
+Head, full figure and hand: MakeHuman base mesh (makehumancommunity/mpfb2), released under CC0 1.0.
+The app smooths and crops it. The faceted head was laid out for this app using it as a guide.
+
+Scanned head: "Infinite, 3D Head Scan" by Lee Perry-Smith, licensed under a Creative Commons
+Attribution 3.0 Unported License (https://creativecommons.org/licenses/by/3.0/), based on a work at
+www.triplegangers.com. Converted for this app, with textures removed.
+
+3D engine: three.js
+
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
